@@ -5,25 +5,25 @@
 </p>
 
 <p align="center">
-  <b>Custom Galaxy Creation & Editing Toolkit for Stellaris 4.4.* Pegasus</b><br>
+  <b>Custom Galaxy Creation & Editing Toolkit for Stellaris 4.6.2 Corona Borealis</b><br>
   Design, generate, edit, and export fully customized Stellaris galaxy maps with complete visual control.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-blue">
-  <img src="https://img.shields.io/badge/Stellaris-4.4.*-orange">
-  <img src="https://img.shields.io/badge/version-1.0.5-green">
+  <img src="https://img.shields.io/badge/Stellaris-4.6.2-orange">
+  <img src="https://img.shields.io/badge/version-1.0.6-green">
 </p>
 
 ---
 
 # Download
 
-## Latest Release (v1.0.5)
+## Latest Release (v1.0.6)
 
-Exports target Stellaris `4.4.*` and are tested against game version **4.4.1**.
+Version **1.0.6** targets Stellaris `4.6.*` (Corona Borealis). Export tests and editor startup checks pass, and referenced game definitions were checked against **v4.6.2 (9281)**. In-game galaxy generation still needs verification.
 
-[Download Stellaris Map Editor v1.0.5](https://github.com/non-npc/Stellaris-Map-Editor/releases/download/v1.0.5/Stellaris_map_editor_v105.zip)
+[Download Stellaris Map Editor v1.0.6](https://github.com/non-npc/Stellaris-Map-Editor/releases/download/v1.0.6/Stellaris_map_editor_v106.zip)
 
 ---
 
@@ -39,7 +39,7 @@ Exports target Stellaris `4.4.*` and are tested against game version **4.4.1**.
 - Star system editing
 - Advanced galaxy generation settings
 - Real-time visual galaxy preview
-- Export directly into Stellaris 4.4-compatible mod format
+- Export directly into Stellaris 4.6-compatible mod format
 - Supports symbolic and geometric galaxy layouts
 - Automatic galaxy scaling based on star count and galaxy size
 
@@ -66,7 +66,7 @@ Exports target Stellaris `4.4.*` and are tested against game version **4.4.1**.
 
 # Stellaris Version
 
-- Stellaris 4.4.* Pegasus (`4.4.*` export target)
+- Stellaris 4.6.2 Corona Borealis (`4.6.*` export target)
 
 ---
 
@@ -95,7 +95,7 @@ Modify:
 
 ## 4. Export the Galaxy
 
-Export directly into a playable Stellaris mod format for version 4.4.*.
+Export directly into a playable Stellaris mod format for version 4.6.*.
 In New Game setup, choose **Galaxy Shape: Elliptical**, then select your exported scenario.
 
 ---
@@ -353,6 +353,15 @@ Example:
 ---
 
 # Version History
+
+## v1.0.6 — Stellaris v4.6.2 compatibility
+
+- Default export target updated to `4.6.*` (Corona Borealis).
+- Older default project targets (`4.3.*`, `4.3.7`, `4.4.*`, `4.4.1`, and `4.5.*`) upgrade on export without changing saved metadata; custom targets are preserved.
+- Updated compatibility messages and added regression tests for version handling and exports.
+- Checked vanilla initializers, star and planet classes, galaxy shapes, and gateway definitions against v4.6.2.
+- Nebulas remain exported as manual notes; in-game validation is still required.
+
 
 ## v1.0.5
 
