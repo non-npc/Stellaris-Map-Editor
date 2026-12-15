@@ -21,7 +21,7 @@
 
 ## Latest Release (v1.0.6)
 
-Version **1.0.6** targets Stellaris `4.6.*` (Corona Borealis). Export tests and editor startup checks pass, and referenced game definitions were checked against **v4.6.2 (9281)**. In-game galaxy generation still needs verification.
+Version **1.0.6** targets Stellaris `4.6.*` (Corona Borealis). Export tests and editor startup checks pass, and referenced game definitions were checked against **v4.6.2 (9281)**.
 
 [Download Stellaris Map Editor v1.0.6](https://github.com/non-npc/Stellaris-Map-Editor/releases/download/v1.0.6/Stellaris_map_editor_v106.zip)
 
